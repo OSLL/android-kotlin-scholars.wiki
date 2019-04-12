@@ -1,0 +1,1 @@
+[Гуглодок с дипломом курса](https://docs.google.com/document/d/1mBi_Uvm0Rl9ZvFtvIPcYBkwvTnT2jHJdrCs0_Tq4DVw/edit?usp=sharing)
