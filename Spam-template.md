@@ -9,7 +9,7 @@
 На завтрашнем занятии ...
 
 [Директория со всеми материалами курса](https://drive.google.com/drive/u/1/folders/0B-cth7-Fd75FQnJLYktiX3JhT2c)  
-[Репозиторий с исходными кодами примеров](https://github.com/OSLL/android-kotlin-express-course19)
+[Репозиторий с исходными кодами примеров](https://github.com/OSLL/android-kotlin-express-course19)  
 [Таблица успехов](https://docs.google.com/spreadsheets/d/1pOuCU1eAkaI1BwXgWZLmmBVb_mz6g8MxrqNDZQbi61U/edit#gid=0)
 
 
