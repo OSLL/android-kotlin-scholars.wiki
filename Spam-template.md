@@ -1,0 +1,11 @@
+Коллеги, здравствуйте.
+
+Напоминаем, что занятие пройдет **завтра, дд.мм, в чч.мм, а.###.**
+
+[Директория со всеми материалами курса](https://drive.google.com/drive/u/1/folders/0B-cth7-Fd75FQnJLYktiX3JhT2c)  
+[Репозиторий с исходными кодами примеров](https://github.com/OSLL/android-kotlin-express-course19)
+
+
+Любые вопросы можно задавать на почту:  
+Владимир Андросов, vuandrosov@gmail.com  
+Марк Заславский, mark.zaslavskiy@gmail.com  
