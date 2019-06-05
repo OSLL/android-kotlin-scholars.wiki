@@ -16,3 +16,7 @@
 Любые вопросы можно задавать на почту:  
 Владимир Андросов, vuandrosov@gmail.com  
 Марк Заславский, mark.zaslavskiy@gmail.com  
+
+Следите за нашими обновлениями:
+https://vk.com/osllru
+https://research.jetbrains.org/ru/groups/robolab/schools
