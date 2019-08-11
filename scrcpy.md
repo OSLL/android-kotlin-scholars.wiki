@@ -2,7 +2,7 @@
 
 ### Что надо для запуска
 1. Устройство с ОС Android с 21+ API (5.0.0 Lollipop)
-2. На устройстве должны быть включены настройки usb-debugging и иже с ними.
+2. На устройстве должны быть включены настройки usb-debugging.
 3. Интернет
 4. Немножко терпения
 
@@ -24,7 +24,7 @@ scrcpy доступен через Homebrew командой
 
 #### Для Linux
 
-Плохие новости, под Linux придется [собирать приложение вручную](https://github.com/Genymobile/scrcpy/blob/master/BUILD.md)
+Под Linux придется [собирать приложение вручную](https://github.com/Genymobile/scrcpy/blob/master/BUILD.md)
 
 ### Хорошо, что дальше?
 
@@ -34,9 +34,9 @@ scrcpy доступен через Homebrew командой
 
 Готово, вы восхитительны! Можно добавить немножко базилика:
 
-- Показать прикосновения - `scrcpy -t` или `scrcpy --show-touches`
+- Показать касания экрана- `scrcpy -t` или `scrcpy --show-touches`
 - Фулскрин - `scrcpy -f` или `scrcpy --fullscreen`
-- Всегда быть поверх других окон - `scrcpy -T` или `scrcpy --always-on-top`
+- Всегда поверх других окон - `scrcpy -T` или `scrcpy --always-on-top`
 - Записывать экран - `scrcpy --record outputFilename.mp4`
 
 Дополнительно можно почитать [здесь](https://github.com/Genymobile/scrcpy "здесь")
